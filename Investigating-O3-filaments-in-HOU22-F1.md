@@ -14,5 +14,5 @@ I have taken the dD median of the points > 18 hrs, and subtracted that dD value 
 
 ![image](https://user-images.githubusercontent.com/32418223/206561639-ec37dcda-5110-4286-bf68-fe3ebd6e2ebc.png)
 
-
+The average value of the peaks themselves, using a cut of > 6ppm, is -377 % per mil.
 
