@@ -25,6 +25,8 @@ Focus on the region between 16 and 16.8 hours. The plane is flying level. We see
 
 Unlike the previous flight, however, the layers by altitude do not seem as neat (the plane flew up and down more times - thus you have more repeated altitudes):
 <img width="816" alt="image" src="https://user-images.githubusercontent.com/32418223/206366543-c880f8fd-6ef0-40f1-83a7-13f629852477.png">
+Or, this could be showing that mixing is occurring between levels.
+
 
 There does seem to be a strong enhancement, with ice crystals in sub saturated air (some beginning of flight, also 16 hours). At ~16.8 hours, we see the supersaturated plume. This plot is similar to that above, but now IWC is colored by dD:
 
