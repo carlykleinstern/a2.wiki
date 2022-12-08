@@ -16,3 +16,9 @@ I have taken the dD median of the points > 18 hrs, and subtracted that dD value 
 
 The average value of the peaks themselves, using a cut of > 6ppm, is -377 % per mil.
 
+Profiles might not be a useful way in which to look at the data, since it is temporally extensive, but here is another view of the data:
+
+![image](https://user-images.githubusercontent.com/32418223/206563979-9893ea43-4aa3-4daa-8dbe-0a7345643453.png)
+
+
+![image](https://user-images.githubusercontent.com/32418223/206564023-807412dc-9804-4db1-b8e8-f10c27089b9b.png)
