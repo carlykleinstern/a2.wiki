@@ -8,9 +8,11 @@ You can also a branching patter in the CO. Yellow is the O3 branch 2 from F1, bl
 
 In CO, the lower branch has typically high altitude values of CO (low values) at lower altitudes than normal. 
 
-The O3 values corresponding to this second branch do not look out of the ordinary for F1: 
+The O3 values corresponding to this second branch do not look out of the ordinary for F1:
+ 
 <img width="318" alt="image" src="https://user-images.githubusercontent.com/32418223/206559182-1eabd5c6-b002-427d-a6e6-cb3006a8429d.png">
 
 or F2: 
+
 <img width="318" alt="image" src="https://user-images.githubusercontent.com/32418223/206559248-c240c8e1-afd4-41dc-80df-04344fc05b4e.png">
 With the x axis being time, the y axis O3_PPB, and the second x axis is altitude.
