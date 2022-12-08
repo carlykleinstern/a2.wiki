@@ -22,3 +22,18 @@ Profiles might not be a useful way in which to look at the data, since it is tem
 
 
 ![image](https://user-images.githubusercontent.com/32418223/206564023-807412dc-9804-4db1-b8e8-f10c27089b9b.png)
+
+
+We definitely don't see such filaments from other HOU22 flights. In particular, when we see large spikes of water, coming up from convection, we usually see a strong, broad decrease in O3 for the time period of the water spike, as we see in 17-18 hours for HOU22 F1.
+The enriched, wet filaments of HOU22 F1 16-17 hours are unique. 
+
+<img width="346" alt="image" src="https://user-images.githubusercontent.com/32418223/206569687-287bca56-1dfc-4672-83ce-509e7ae98364.png">
+
+<img width="346" alt="image" src="https://user-images.githubusercontent.com/32418223/206569742-4949c1fc-8aed-4207-b944-79c1172795ba.png">
+
+<img width="346" alt="image" src="https://user-images.githubusercontent.com/32418223/206569789-7e77fe33-ac03-4d9d-af2a-eb88bbecae83.png">
+
+
+
+
+>> Why does this look like plumes "downwind of overshooting convection"?
