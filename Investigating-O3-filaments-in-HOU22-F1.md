@@ -56,6 +56,8 @@ Base of the TTL (isotopic minimum) is at ~15.8km. The air in the plume region ar
 
 <img width="321" alt="image" src="https://user-images.githubusercontent.com/32418223/206584993-a752b627-74da-4d4e-ba93-a657226d50d5.png">
 
+Looking formaldehyde, I don't see any enhancement suggesting very recent convection: 
+<img width="321" alt="image" src="https://user-images.githubusercontent.com/32418223/206586307-d81b88d7-4ecb-492e-ba01-d6c344fa0516.png">
 
 
 
