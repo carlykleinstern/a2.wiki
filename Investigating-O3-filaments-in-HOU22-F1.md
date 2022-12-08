@@ -33,9 +33,10 @@ The enriched, wet filaments of HOU22 F1 16-17 hours are unique.
 
 <img width="346" alt="image" src="https://user-images.githubusercontent.com/32418223/206569915-e10c42a2-8e84-42b2-8e0c-0f9f7aae1e7f.png">
 
-The most similar temporally broad, slightly increasing ozone feature is that of HOU22 F2 17.3-18 hours and HOU22 F3 17.6-18.4 hours. This feature has relatively isotopically light vapor, and fairly constant mixing ratio. .
+The most similar temporally broad, slightly increasing ozone feature is that of HOU22 F2 17.3-18 hours and HOU22 F3 17.6-18.4 hours. The first feature has relatively isotopically light vapor, and fairly constant mixing ratio. The second is isotopically heavier, but without water spikes. 
 
 
 
 
 >> Why does this look like plumes "downwind of overshooting convection"?
+>> How to figure out where spikes are bringing air down from? And what does this mean?
