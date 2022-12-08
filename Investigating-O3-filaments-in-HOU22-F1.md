@@ -6,4 +6,13 @@ We look at filaments that we flew through:
 
 ![image](https://user-images.githubusercontent.com/32418223/206560521-8ccf3d6a-4d85-452d-a6a1-525a804be5a9.png)
 
-The background average for troughs during 16-16.8 hours is -470 % per mil, and during 18-18.4 hours it is -490 % per mil. During the level inbound leg, the average water vapor mixing ratio is 4 ppm, where in the outbound leg that background is 5 ppm.
+The background average for troughs during 16-16.8 hours is -470 % per mil, and during 18-18.4 hours it is -490 % per mil. During the level inbound leg, the average water vapor mixing ratio is 4 ppm, where in the outbound leg that background is 5 ppm:
+
+![image](https://user-images.githubusercontent.com/32418223/206561534-150601f4-09ea-4bf3-bde6-a2c48210900e.png)
+
+I have taken the dD median of the points > 18 hrs, and subtracted that dD value from all the values in both flight regions.  The points are then colored by this anomaly, with red meaning the first part of the flight is more enriched wrt the second half, and blue meaning the opposite. Since these are differences, the colorbar values are not literal. The background regions between plume filaments run slightly heavier than the background seen in the region > 18 hrs (the 470 vs 490 % per mil mentioned above):
+
+![image](https://user-images.githubusercontent.com/32418223/206561639-ec37dcda-5110-4286-bf68-fe3ebd6e2ebc.png)
+
+
+
