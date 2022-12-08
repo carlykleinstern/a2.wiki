@@ -14,6 +14,9 @@ Without an offset in the IWC equivalent ppm, we see how much vapor could be crea
 
 In the second layer, we see a lot of water vapor, and ice in sub saturated air. Ice in sub-saturated air will likely sublimate. We do see an enhancement in isotopic composition in this layer. It might be due to the ice crystals falling from the above layer, albeit both of these examples are displaced horizontally due to the movement of the plane.
 
+<img width="760" alt="image" src="https://user-images.githubusercontent.com/32418223/206534451-c0ab386b-ad79-4412-a46e-642bb9249b94.png">
+
+This plot includes CO tracer. The value of CO in both regions is similar, ~30-32ppb.
 _________________________________________________________
 
 F3 (7/7/2005)
@@ -38,3 +41,5 @@ To see the ice spikes highlighted:
 <img width="797" alt="image" src="https://user-images.githubusercontent.com/32418223/206458515-00ee8f55-904e-4954-a9da-473fcfeb2888.png">
 
 Note that there is also a spike of ice right at the end of the pressure measurements - estimating 300mb, we calculate that ice spike (which is not visible in the above plot) to be equivalent to ~80ppm vapor. 
+
+
