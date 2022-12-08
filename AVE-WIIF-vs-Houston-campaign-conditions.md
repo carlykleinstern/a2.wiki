@@ -8,4 +8,8 @@ We see extreme variation in RH of campaigns - with AVE-WIIF seeing supersaturati
 
 Now let's look at the difference in isotopic minima at the base of the TTL in all 3 campaigns: 
 
+<img width="356" alt="image" src="https://user-images.githubusercontent.com/32418223/206369173-4711e969-8406-4f41-88b5-c35720426f78.png">
+<img width="356" alt="image" src="https://user-images.githubusercontent.com/32418223/206369215-2d0b9c8f-7422-4270-bd15-3704a0a783cf.png">
+<img width="356" alt="image" src="https://user-images.githubusercontent.com/32418223/206369239-467d6583-de8b-4d9b-945e-1e90e3240bbd.png">
 
+We see the strongest isotopic minimum in HOU21, followed by AVE-WIIF. This is confusing to me as we did not see any recent convection in HOU21. The base of the TTL is slightly lower (right below 15km) in HOU21 than the other campaigns.
