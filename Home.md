@@ -23,7 +23,11 @@ Overview of the flight:
 
 Focus on the region between 16 and 16.8 hours. The plane is flying level. We see two water spikes, with the second being about 100 % per mill more depleted than the first. At both times, there are ice particles. In the first, more enhanced plume, the ice particles are in sub saturated air. In the second, more depleted plume, the ice crystals are in saturated and supersaturated air. Need to look at the convective influence of the two different plumes - their origins might be distinct.
 
-Unlike the previous flight, however, the layers by altitude do not seem as neat:
+Unlike the previous flight, however, the layers by altitude do not seem as neat (the plane flew up and down more times - thus you have more repeated altitudes):
 <img width="816" alt="image" src="https://user-images.githubusercontent.com/32418223/206366543-c880f8fd-6ef0-40f1-83a7-13f629852477.png">
 
-There does seem to be a strong enhancement, with ice crystals in sub saturated air, from the beginning to middle of the flight
+There does seem to be a strong enhancement, with ice crystals in sub saturated air (some beginning of flight, also 16 hours). At ~16.8 hours, we see the supersaturated plume. This plot is similar to that above, but now IWC is colored by dD:
+
+<img width="816" alt="image" src="https://user-images.githubusercontent.com/32418223/206367517-b404bba9-89c6-4a5f-9f29-9acda747767f.png">
+
+The 16.8 plume does seem about 50-100 % per mil more depleted than the 16 hour plume.
