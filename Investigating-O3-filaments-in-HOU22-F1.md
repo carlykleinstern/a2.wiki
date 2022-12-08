@@ -35,6 +35,11 @@ The enriched, wet filaments of HOU22 F1 16-17 hours are unique.
 
 The most similar temporally broad, slightly increasing ozone feature is that of HOU22 F2 17.3-18 hours and HOU22 F3 17.6-18.4 hours. The first feature has relatively isotopically light vapor, and fairly constant mixing ratio. The second is isotopically heavier, but without water spikes. 
 
+This plot includes the O3 profile of the filaments, in red:
+
+<img width="315" alt="image" src="https://user-images.githubusercontent.com/32418223/206579665-1f84a80d-1dfe-42d7-8528-3fe3f70b3459.png">
+
+This red points follow the trend of Branch 1 but are slightly lower in altitude. 
 
 
 
