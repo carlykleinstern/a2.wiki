@@ -40,7 +40,12 @@ This plot includes the O3 profile of the filaments, in red:
 <img width="315" alt="image" src="https://user-images.githubusercontent.com/32418223/206579665-1f84a80d-1dfe-42d7-8528-3fe3f70b3459.png">
 
 This red points follow the trend of Branch 1 but are slightly lower in altitude. 
+Here are the filament points highlighted in red for a plot of CO:
+<img width="315" alt="image" src="https://user-images.githubusercontent.com/32418223/206580520-816e5337-dc0a-4ce0-984c-6d13a1c5dd2b.png">
 
+Where the two branches meet, it seems that there is some air from higher up being seen about ~.5km lower. I am not sure how the air motions within plumes work, though. Here is a diagram from Semantic Scholar: 
+
+![image](https://user-images.githubusercontent.com/32418223/206580971-f0760fd7-5c50-425e-afe9-a6acca22dac2.png)
 
 
 >> Why does this look like plumes "downwind of overshooting convection"?
