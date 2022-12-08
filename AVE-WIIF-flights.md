@@ -31,3 +31,8 @@ There does seem to be a strong enhancement, with ice crystals in sub saturated a
 <img width="816" alt="image" src="https://user-images.githubusercontent.com/32418223/206367517-b404bba9-89c6-4a5f-9f29-9acda747767f.png">
 
 The 16.8 plume does seem about 50-100 % per mil more depleted than the 16 hour plume.
+
+To see the ice spikes highlighted: 
+<img width="797" alt="image" src="https://user-images.githubusercontent.com/32418223/206458515-00ee8f55-904e-4954-a9da-473fcfeb2888.png">
+
+Note that there is also a spike of ice right at the end of the pressure measurements - estimating 300mb, we calculate that ice spike (which is not visible in the above plot) to be equivalent to ~80ppm vapor. 
