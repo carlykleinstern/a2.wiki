@@ -43,9 +43,7 @@ This red points follow the trend of Branch 1 but are slightly lower in altitude.
 Here are the filament points highlighted in red for a plot of CO:
 <img width="315" alt="image" src="https://user-images.githubusercontent.com/32418223/206580520-816e5337-dc0a-4ce0-984c-6d13a1c5dd2b.png">
 
-Where the two branches meet, it seems that there is some air from higher up being seen about ~.5km lower. I am not sure how the air motions within plumes work, though. Here is a diagram from Semantic Scholar: 
-
-![image](https://user-images.githubusercontent.com/32418223/206580971-f0760fd7-5c50-425e-afe9-a6acca22dac2.png)
+Where the two branches meet, it seems that there is some air from higher up being seen about ~.5km lower. I am not sure how the air motions within plumes work, though. 
 
 If we look at the mean background O3 values for the three HOU22 flights, at around 15km, for F1 we see: 148 ppb, F2: 138 ppb, F3: 138 ppb. The background in F1 is comparable to the other flights - only a bit elevated. In F1 there were deeper dives which would misleadingly seem that the background was ~76 ppb, or half that of the other flights. We do not include this anomalous dive.
 
@@ -61,6 +59,5 @@ Base of the TTL (isotopic minimum) is at ~15.8km. The air in the plume region ar
 
 
 
-
 >> Why does this look like plumes "downwind of overshooting convection"?
->> How to figure out where spikes are bringing air down from? And what does this mean?
+>> How to figure out where spikes are bringing air down from? 
