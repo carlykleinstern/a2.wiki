@@ -16,3 +16,6 @@ or F2:
 
 <img width="318" alt="image" src="https://user-images.githubusercontent.com/32418223/206559248-c240c8e1-afd4-41dc-80df-04344fc05b4e.png">
 With the x axis being time, the y axis O3_PPB, and the second x axis is altitude.
+
+These portions are not associated with anomalously high enrichments in dD.
+
