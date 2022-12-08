@@ -1,5 +1,3 @@
-Welcome to the a2 wiki!
-
 Analyzing AVE-WIIF flights. F2 (7/5/2005)
 
 ![image](https://user-images.githubusercontent.com/32418223/206327062-5290508c-a733-402c-b230-14a7a98a7a75.png)
@@ -12,4 +10,20 @@ First, the x axis is EQUIVALENT WATER VAPOR of ice crystals. Note in this plot, 
 
 <img width="794" alt="image" src="https://user-images.githubusercontent.com/32418223/206359694-5a724f25-6731-456a-ab55-c90a9152e3d4.png">
 
-Without an offset in the IWC equivalent ppm, we see how much vapor could be created by the amount of ice seen. At the time layer, we do not see this much water vapor. Could this mean that all of the vapor is locked in the ice form? The ice is probably growing, because the environment is so supersaturated. This is an example of dehydration of the environment, I think. I do not have any tracers of convective influence product yet, but it would be interesting to see if this is an example of fresh convection.
+Without an offset in the IWC equivalent ppm, we see how much vapor could be created by the amount of ice seen. In the top layer, we do not see this much water vapor. Could this mean that all of the vapor is locked in the ice form? The ice is probably growing, because the environment is so supersaturated. This is an example of dehydration of the environment, I think. I do not have any tracers of convective influence product yet, but it would be interesting to see if this is an example of fresh convection.
+
+In the second layer, we see a lot of water vapor, and ice in sub saturated air. Ice in sub-saturated air will likely sublimate. We do see an enhancement in isotopic composition in this layer. It might be due to the ice crystals falling from the above layer, albeit both of these examples are displaced horizontally due to the movement of the plane.
+
+_________________________________________________________
+
+F3 (7/7/2005)
+
+Overview of the flight: 
+<img width="817" alt="image" src="https://user-images.githubusercontent.com/32418223/206362480-f1835c83-1f66-4fa1-8bf7-559bb964013d.png">
+
+Focus on the region between 16 and 16.8 hours. The plane is flying level. We see two water spikes, with the second being about 100 % per mill more depleted than the first. At both times, there are ice particles. In the first, more enhanced plume, the ice particles are in sub saturated air. In the second, more depleted plume, the ice crystals are in saturated and supersaturated air. Need to look at the convective influence of the two different plumes - their origins might be distinct.
+
+Unlike the previous flight, however, the layers by altitude do not seem as neat:
+<img width="816" alt="image" src="https://user-images.githubusercontent.com/32418223/206366543-c880f8fd-6ef0-40f1-83a7-13f629852477.png">
+
+There does seem to be a strong enhancement, with ice crystals in sub saturated air, from the beginning to middle of the flight
