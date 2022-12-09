@@ -13,6 +13,14 @@ First, the x axis is EQUIVALENT WATER VAPOR of ice crystals. Note in this plot, 
 Without an offset in the IWC equivalent ppm, we see how much vapor could be created by the amount of ice seen. In the top layer, we do not see this much water vapor. Could this mean that all of the vapor is locked in the ice form? The ice is probably growing, because the environment is so supersaturated. This is an example of dehydration of the environment, I think. I do not have any tracers of convective influence product yet, but it would be interesting to see if this is an example of fresh convection.
 
 In the second layer, we see a lot of water vapor, and ice in sub saturated air. Ice in sub-saturated air will likely sublimate. We do see an enhancement in isotopic composition in this layer. It might be due to the ice crystals falling from the above layer, albeit both of these examples are displaced horizontally due to the movement of the plane.
+
+Hard to conclude if the environment is depleted and the ice is spewed there, or if the ice is dehydrating the environment.
+Does temperature tell me anything?
+Also, it seems that layer 1 has higher saturations (124% vs 94%) but is not, on average, more depleted (both about -580). 
+
+<img width="799" alt="image" src="https://user-images.githubusercontent.com/32418223/206801631-23b0c41d-709b-46f1-95c4-f0e832a5a96d.png">
+
+
 _________________________________________________________
 
 F3 (7/7/2005)
