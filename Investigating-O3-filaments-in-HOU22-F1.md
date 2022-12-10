@@ -67,7 +67,7 @@ Looking at individual plumes:
 <img width="369" alt="image" src="https://user-images.githubusercontent.com/32418223/206824555-cd6f6c50-e5ec-4f25-b459-0e11255e1fc1.png">
 
 We see clearly that water peaks correspond with ozone peaks. This is conclusive.
-The last plot shows the branding. The brown spike is not actually associated with the early spikes, but instead the late feature. The cyan and brown plumes seems to connect the two branches, which is weird and interesting. I believe this is because these features are much broader and thus sample a range of ozone values, whereas the early spikes are literally that; extremely temporally short.
+The last plot shows the branding. The brown spike is not actually associated with the early spikes, but instead the late feature. The cyan and brown plumes seems to connect the two branches, which is weird and interesting. I believe this is because these features are much broader and thus sample a range of ozone values, whereas the early spikes are literally that; extremely temporally short. The black plume also has scatter - it is also broader.
 
 >> Why does this look like plumes "downwind of overshooting convection"?
 >> How to figure out where spikes are bringing air down from? 
