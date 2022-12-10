@@ -75,7 +75,7 @@ Let's look more closely at the "gun handle" looking portion of the O3 profile (i
 <img width="435" alt="image" src="https://user-images.githubusercontent.com/32418223/206826805-962d8d52-2a33-4353-b577-e48474a0a024.png">
 <img width="435" alt="image" src="https://user-images.githubusercontent.com/32418223/206826796-f5b1bb54-8bae-4575-91c9-d469ad864396.png">
 
-We see that this constant ozone but somewhat increasing CO corresponds to broader peaks in CO. This is likely due to mixed air - because there is an O3 and H2O peak and a CO peak; this is complicated and must be due to mixing, as we would expect a CO dip (and see those a few times).
+We see that this constant ozone but somewhat increasing CO corresponds to broader peaks in CO. This is likely due to mixed air - because there is an O3 and H2O peak and a CO peak; this is complicated and must be due to mixing, as we would expect a CO dip (and see those a few times). These seem to be at the "bases" of O3 peaks, thus explaining the constant value of O3. **Is this background??**
 
 >> Why does this look like plumes "downwind of overshooting convection"?
 >> How to figure out where spikes are bringing air down from? 
