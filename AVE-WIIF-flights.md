@@ -20,6 +20,20 @@ Also, it seems that layer 1 has higher saturations (124% vs 94%) but is not, on 
 
 <img width="799" alt="image" src="https://user-images.githubusercontent.com/32418223/206801631-23b0c41d-709b-46f1-95c4-f0e832a5a96d.png">
 
+Continuing the analysis...
+
+<img width="501" alt="image" src="https://user-images.githubusercontent.com/32418223/206813446-52180d56-cef5-4c34-9a8f-59addcc5e308.png">
+
+We see that the background air is very much undersaturated, as makes sense because the plume between 15-16 hours has about 4x as much water. We see a mix of slightly over and undersaturated RH values. Here is a zoom in: 
+
+<img width="691" alt="image" src="https://user-images.githubusercontent.com/32418223/206819574-ef8c8ea4-42c4-496d-841c-8bb0efa7a109.png">
+
+The water vapor from 15-15.2 hours is around -500 per mil. The plane begins to descend a bit, to about 14 km. This is when the plane sees a huge increase in water, from about 20 to 75 ppm. At right around 15.2 hours we see an undersaturated spike of ice in undersaturated air. There is an overall increase in water vapor. We see only very small temperature fluctuations. **Can I say something about the dD distribution compared to saturated/unsaturated ice?**
+
+![image](https://user-images.githubusercontent.com/32418223/206821466-638137f7-8964-48e2-86ec-fdf127fa2614.png)
+
+Water vapor mixing ratio is nearly constant. The large temperature fluctuations seem to be indicative of the plane changing altitude instead of pointing to different air masses, since the water vapor mixing ratio and dD is so consistent. There is a huge spike of ice in supersaturated air at 17.2 hours. This corresponds with an increase in water and strong depletion, indicating a fresh outflow. **Do we really think this even though there is not a big increase in water vapor??** Looking at HWV, the water vapor peak goes to about 20ppm, which is a doubling. There seems to be tiny, interspersed regions of sub saturated air within in region which is generally super saturated.
+
 
 _________________________________________________________
 
