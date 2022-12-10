@@ -77,5 +77,10 @@ Let's look more closely at the "gun handle" looking portion of the O3 profile (i
 
 We see that this constant ozone but somewhat increasing CO corresponds to broader peaks in CO. This is likely due to mixed air - because there is an O3 and H2O peak and a CO peak; this is complicated and must be due to mixing, as we would expect a CO dip (and see those a few times). These seem to be at the "bases" of O3 peaks, thus explaining the constant value of O3. **Is this background??**
 
+Looking at peaks 8 and 9: 
+<img width="559" alt="image" src="https://user-images.githubusercontent.com/32418223/206879327-ced8223e-5847-45de-a776-5e0feab1958e.png">
+
+From temperature fluctuations, they appear to be the same airmass? We see no water spikes, instead a constant water background, around 4 ppm. The isotopic composition is also quite uniform, around -500 per mil. These are broader plumes increasing O3 and gradual decreases in CO. This seems to be stratospheric air, as well. 
+
 >> Why does this look like plumes "downwind of overshooting convection"? When the overshooting occurs, some wave breaking occurs. This will be pulled away from the location (towards the anvil) by the wind. We would be sampling it after it has detrained some.
->> How to figure out where spikes are bringing air down from? Look at values of tracers, such as ozone
+>> How to figure out where spikes are bringing air down from? Look at values of tracers, such as ozone. Since it is not a sharp peak, this air seems better mixed than the first example. Or is it just stratospheric??? Low water. CO dips.
