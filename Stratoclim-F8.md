@@ -6,7 +6,7 @@ We will focus on the northwest leg, and split it up into 2 parts, out (Leg 1) an
 
 Leg 1: 11-11.6 hrs, Leg 2: 11.6-12.6 hrs. The last 2/3rds of each leg is at a different altitude (Leg 2 ends the flight).
  
->> **Can we have ice particles but not IWC? **
+**Can we have ice particles but not IWC? **
 
 
 
