@@ -33,4 +33,7 @@ vs. Ice inhalation:
 
 <img width="412" alt="image" src="https://user-images.githubusercontent.com/32418223/215664227-d9fd77de-486f-43f9-b914-21541a97f33d.png">
 
+For the sedimentation candidate, we see increased ozone and decreased CO wrt background, signaling that the air might be coming from above.
+
+Inhalation 1: 16km; inhalation 2: 17km; sedimentation candidate: 17km.
 
