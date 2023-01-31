@@ -7,7 +7,6 @@ We will need to look at the satellite imagery of the flight, but for now investi
 
 <img width="527" alt="image" src="https://user-images.githubusercontent.com/32418223/215629989-cf62c532-ea26-4dbb-a965-ebe276fef67d.png">
 
-
 * Can we have ice particles but not IWC? No...you integrate the particle size bins to get IWC. Any particles at all and you will get some non-zero IWC.
 * What does small amounts of IWC tell us?
 * What is considered a "big" particle (aka, diameter cutoff)? The sedimenting particles can't be tiny - if we see tiny particles we wouldn't be able to determine if they are on their way up, or just starting on their way down...CDP can only see particles < ~40um, these are all small...
@@ -21,5 +20,14 @@ Here are some plots to use in order to identify the sedimentation event:
 
 <img width="812" alt="image" src="https://user-images.githubusercontent.com/32418223/215631731-c6ba5839-de0f-429b-a326-ba78bdcfe7d3.png">
 
+The IWC and H2O peaks @ 9.6 and 9.8 hours are when the instrument ingested ice particles. The supersaturations here are beyond 500% RHi. In leg 2, we see a temporally short region where the RH is bordering on saturation and below. CDP sees near the largest particle sizes that it can. These particles, are on average, larger than the particles seen during the two ice ingestion examples in leg 1. 
+
+Sedimentation event candidate:
+
+<img width="412" alt="image" src="https://user-images.githubusercontent.com/32418223/215632554-6fee8646-d438-4fad-8854-3105a4dc8922.png">
+
+vs. Ice inhalation:
+
+<img width="412" alt="image" src="https://user-images.githubusercontent.com/32418223/215632684-021be5bc-2c3e-43f7-9efb-e7004b672138.png">
 
 
