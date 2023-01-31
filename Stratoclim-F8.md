@@ -15,9 +15,11 @@ We will need to look at the satellite imagery of the flight, but for now investi
 In legs 1 and 2 we see instances of ChiWIS inhaling many ice particles, thus causing the RHi to skyrocket in calculations: 
 
 <img width="531" alt="image" src="https://user-images.githubusercontent.com/32418223/215587392-7a4d0eb6-af42-4057-842f-03a8a732712f.png">
-
           
 Lat and lon plots become less important, now that I realize we aren't looking at legs 4 and 5 which overlap...
+Here are some plots to use in order to identify the sedimentation event:
+
+<img width="812" alt="image" src="https://user-images.githubusercontent.com/32418223/215631731-c6ba5839-de0f-429b-a326-ba78bdcfe7d3.png">
 
 
 
