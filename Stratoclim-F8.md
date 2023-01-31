@@ -23,10 +23,14 @@ Here are some plots to use in order to identify the sedimentation event:
 The IWC and H2O peaks @ 9.6 and 9.8 hours are when the instrument ingested ice particles. The supersaturations here are beyond 500% RHi. In leg 2, we see a temporally short region where the RH is bordering on saturation and below. CDP sees near the largest particle sizes that it can. These particles have, on average, the same diameter as those seen during the inhalation.
 Sedimentation event candidate:
 
-<img width="412" alt="image" src="https://user-images.githubusercontent.com/32418223/215632554-6fee8646-d438-4fad-8854-3105a4dc8922.png">
+![image](https://user-images.githubusercontent.com/32418223/215661867-da81fcfa-77a1-45af-b1a2-dda7b4406bb4.png)
+<img width="412" alt="image" src="https://user-images.githubusercontent.com/32418223/215661916-87ccd329-f746-45a9-b9c3-d4a536c56400.png">
+
 
 vs. Ice inhalation:
 
-<img width="412" alt="image" src="https://user-images.githubusercontent.com/32418223/215632684-021be5bc-2c3e-43f7-9efb-e7004b672138.png">
+<img width="412" alt="image" src="https://user-images.githubusercontent.com/32418223/215663825-1d3875aa-9e54-4f9c-82f4-b6ac5244575b.png">
+
+<img width="412" alt="image" src="https://user-images.githubusercontent.com/32418223/215664227-d9fd77de-486f-43f9-b914-21541a97f33d.png">
 
 
