@@ -27,7 +27,7 @@ Sedimentation event candidate:
 <img width="412" alt="image" src="https://user-images.githubusercontent.com/32418223/215661916-87ccd329-f746-45a9-b9c3-d4a536c56400.png">
 
 
-vs. Ice inhalation:
+vs. Ice inhalation (at times 34550 and 35500):
 
 <img width="412" alt="image" src="https://user-images.githubusercontent.com/32418223/215663825-1d3875aa-9e54-4f9c-82f4-b6ac5244575b.png">
 
