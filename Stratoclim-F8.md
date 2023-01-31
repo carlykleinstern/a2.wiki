@@ -3,7 +3,10 @@ In Stratoclim F8 we see an example of flying over the same region of Nepal twice
 <img width="452" alt="image" src="https://user-images.githubusercontent.com/32418223/215301567-c349dfd3-9668-46a0-928b-cbdd70050f5c.png">
 
 The flight path went south (1) [ 9-9.5 hrs ], then northwest (2) [ 10-10.5 hrs ], then northeast (3) [ 10.5-11 hrs ], then northwest (4), and finally back to Kathmandu (5). Legs 4 and 5 are in stratospheric air and generally higher than legs 1, 2, 3.
-We will need to look at the satellite imagery of the flight, but for now investigate the differences between legs 1 and 2.
+We will need to look at the satellite imagery of the flight, but for now investigate the differences between legs 1 and 2. Here is the flight map colored by time:
+
+<img width="527" alt="image" src="https://user-images.githubusercontent.com/32418223/215629989-cf62c532-ea26-4dbb-a965-ebe276fef67d.png">
+
 
 * Can we have ice particles but not IWC? No...you integrate the particle size bins to get IWC. Any particles at all and you will get some non-zero IWC.
 * What does small amounts of IWC tell us?
