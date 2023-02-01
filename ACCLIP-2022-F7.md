@@ -17,4 +17,8 @@ And for the second peak (in green):
 
 <img width="542" alt="image" src="https://user-images.githubusercontent.com/32418223/216117672-5dc3a85c-ef04-48e4-a0d1-b69c339da353.png">
 
+Using Ren's definitions, both of these convective encounters seem to originate from Eastern China:
+<img width="328" alt="image" src="https://user-images.githubusercontent.com/32418223/216120030-145e9bcc-7f18-4094-888e-f94789a893d9.png">
+
+
 
