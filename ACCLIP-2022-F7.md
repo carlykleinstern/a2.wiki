@@ -9,6 +9,12 @@ The two most depleted regions of this flight happen in dives, at the same WV mix
 
 Looking at the Ren's CI pressure, the first event intersected CI around 200 mb, whereas the second cirrus event intersected at a much high pressure.
 
+<img width="544" alt="image" src="https://user-images.githubusercontent.com/32418223/216123177-b21c7639-30bc-44c0-a871-4ed69ef8c5a8.png">
+
+
+<img width="544" alt="image" src="https://user-images.githubusercontent.com/32418223/216123056-57a24736-6f38-4227-bfe2-f1ff3ac24d0e.png">
+
+
 For the first peak, it's lat Lon is highlighted in blue, and where the air came from is shown by the colorbar. Pink notes where all parcels during the flight were convectively influenced. 
 
 <img width="542" alt="image" src="https://user-images.githubusercontent.com/32418223/216117540-57854360-90a5-420e-b7c2-23876e1ac246.png">
