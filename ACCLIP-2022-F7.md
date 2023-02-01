@@ -26,5 +26,4 @@ And for the second peak (in green):
 Using Ren's definitions, both of these convective encounters seem to originate from Eastern China:
 <img width="328" alt="image" src="https://user-images.githubusercontent.com/32418223/216120030-145e9bcc-7f18-4094-888e-f94789a893d9.png">
 
-
-
+The second peak, seen in cirrus, was convectively influenced nearer to the surface, but has less CO and SO2 than the first peak, which was convectively influenced much higher up. 
