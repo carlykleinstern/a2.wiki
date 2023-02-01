@@ -5,7 +5,7 @@ Here you see scaled pressure in black, presence of cirrus in grey, and the most 
 
 
 
-The two most depleted regions of this flight happen in dives, at the same WV mixing ratio, with an average depletion of -670. The first peak is not in cirrus and the second peak is. Both seem to have convective influence < 5 days (but I don't have probabilities in Ren's product...). The median age is 1 day, which seems reasonable given the severe depletion.
+The two most depleted regions of this flight happen in dives (150 mb), at the same WV mixing ratio, with an average depletion of -670. The first peak is not in cirrus and the second peak is. Both seem to have convective influence < 5 days (but I don't have probabilities in Ren's product...). The median age is 1 day, which seems reasonable given the severe depletion.
 
 Looking at the Ren's CI pressure, the first event intersected CI around 200 mb, whereas the second cirrus event intersected at a much high pressure.
 
