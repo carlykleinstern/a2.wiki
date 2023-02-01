@@ -28,4 +28,4 @@ Using Ren's definitions, both of these convective encounters seem to originate f
 
 The second peak, seen in cirrus, was convectively influenced nearer to the surface, even more recently than peak 1, but has less CO and SO2 than the first peak, which was convectively influenced much higher up. 
 
-Could the 2nd, in cirrus peak be a "pollution" cloud from Eastern China?
+Could the 2nd, in cirrus peak be a "pollution" cloud from Eastern China? It seems Eastern China is produces/ experiences a large fraction of pollution.
