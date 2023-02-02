@@ -64,5 +64,6 @@ Peaks 5:
 
 
 For descent: 
+
 <img width="463" alt="image" src="https://user-images.githubusercontent.com/32418223/216428335-ea2fc7af-853a-4d36-a20a-c7951845a4fa.png">
 
