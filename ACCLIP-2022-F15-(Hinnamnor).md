@@ -60,6 +60,7 @@ For the zoom climb right before peak 1, we do not see the characteristic increas
 Peaks 1 and 2:
 
 <img width="463" alt="image" src="https://user-images.githubusercontent.com/32418223/216428999-93a93180-666e-45d4-86fe-1c2fb21d2090.png">
+Peak 2 seems to be correlated with a dip in O3 and a peak in CO. 
 
 Peaks 5:
 
