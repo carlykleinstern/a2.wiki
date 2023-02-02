@@ -2,6 +2,10 @@ In this flight we encountered typhoon Hinnamnor. Here is a snapshot of Himawari 
 
 <img width="461" alt="image" src="https://user-images.githubusercontent.com/32418223/216477439-082e2b36-e566-4944-a7cf-607301d39414.png">
 
+Here is the ROSCOE curtain plot from that day:
+
+<img width="928" alt="image" src="https://user-images.githubusercontent.com/32418223/216477629-6c806a33-8d84-4aeb-818e-a8ff3ddc3528.png">
+
 
 Flight with tracers:
 
