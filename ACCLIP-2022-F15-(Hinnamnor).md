@@ -10,7 +10,7 @@ Pressure seen throughout the flight:
 
 To get a sense of where the plane was at each time and which water peaks that corresponds to, see the 2 below plots with the same color scale. 
 
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/32418223/216370475-4ddd533e-5441-4349-85b5-a24f2bf5f2bf.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/32418223/216370475-4ddd533e-5441-4349-85b5-a24f2bf5f2bf.png">
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/32418223/216377163-293041d8-7ece-4c0f-a028-5da6a991a767.png">
 
 
