@@ -27,11 +27,13 @@ This is the trend for only peak 1 and 2:
 This is the trend for all of flight 15:
 <img width="495" alt="image" src="https://user-images.githubusercontent.com/32418223/216419492-13095e50-1411-4d77-b1da-3ef04f09b792.png">
 
-We see that for F15, the most depleted vapor at the highest mixing ratios are contributed by peak 1 (peak 2 is more enriched and at lower water and thus could not be contributing in this way).
+We see that for F15, the most depleted vapor at the highest mixing ratios are contributed by peak 1 (peak 2 is more enriched and at lower water and thus could not be contributing in this way). 
 
 Here is the overall trend of Korea flights:
 <img width="495" alt="image" src="https://user-images.githubusercontent.com/32418223/216419444-a56d8351-0203-44db-9843-d7e25c5491bb.png">
 
+F15 is NOT the only contributor to highly depleted vapor trend at mixing ratios ~14ppm and ~360K. 
+F15 DOES contribute the most enriched water at the highest ppm for the Korea campaign (~8ppm, 388K). 
 
 Tracer-tracer relation is not highly anamolous: 
 
