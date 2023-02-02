@@ -16,6 +16,12 @@ There should be clouds from the WhatsApp messages, but CAPS has no cirrus data f
 In peak 2 we do see the conditions closest to saturation during the flight, and here we also see particles 10-50um: 
 <img width="495" alt="image" src="https://user-images.githubusercontent.com/32418223/216381502-576178f6-7d9a-4a2e-a671-69586756203a.png">
 
+
+DD throughout the flight: 
+
+<img width="495" alt="image" src="https://user-images.githubusercontent.com/32418223/216423696-de017998-7639-4246-954e-eb409f396b84.png">
+
+
 Pressure seen throughout the flight: 
 
 <img width="628" alt="image" src="https://user-images.githubusercontent.com/32418223/216368952-b636d79c-e308-4ca2-9545-7675e634af0c.png">
