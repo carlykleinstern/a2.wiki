@@ -8,6 +8,12 @@ Pressure seen throughout the flight:
 
 <img width="628" alt="image" src="https://user-images.githubusercontent.com/32418223/216368952-b636d79c-e308-4ca2-9545-7675e634af0c.png">
 
+To get a sense of where the plane was at each time and which water peaks that corresponds to, see the 2 below plots with the same color scale. 
+
+<img width="529" alt="image" src="https://user-images.githubusercontent.com/32418223/216370475-4ddd533e-5441-4349-85b5-a24f2bf5f2bf.png">
+
+<img width="307" alt="image" src="https://user-images.githubusercontent.com/32418223/216370554-058011eb-9fc4-4722-ab9b-326453a4efa5.png">
+
 
 Tracer-tracer relation is not highly anamolous: 
 
