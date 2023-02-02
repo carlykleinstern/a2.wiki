@@ -1,6 +1,6 @@
 In this flight, we encountered super typhoon Hinnamnor. We did not encounter any cirrus.
 Not as much of a depleted outlier as I had thought (however, check out F5...).
-There should be clouds from the WhatsApp messages, but CAPS has no data for this flight. However, the relative humidity doesn't seem compatible with cloud...
+There should be clouds from the WhatsApp messages, but CAPS has no cirrus data for this flight. I do see some bigger particles in peak 2.  However, the relative humidity doesn't seem compatible with cloud...
 
 <img width="461" alt="image" src="https://user-images.githubusercontent.com/32418223/216368052-7c649e63-d21f-41b0-b121-b7c6914faacc.png">
 
