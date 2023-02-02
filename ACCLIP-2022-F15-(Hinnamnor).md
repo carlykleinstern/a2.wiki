@@ -51,12 +51,15 @@ Tracer-tracer relation is not highly anamolous:
 <img width="473" alt="image" src="https://user-images.githubusercontent.com/32418223/216368419-a1187f86-60b6-4a16-beef-e760e31aa6e2.png">
 
 For the whole flight: 
+
 <img width="750" alt="image" src="https://user-images.githubusercontent.com/32418223/216428255-3d1b467e-a574-49f6-8634-392b3aae6bd6.png">
 
 Peaks 1 and 2:
+
 <img width="463" alt="image" src="https://user-images.githubusercontent.com/32418223/216428999-93a93180-666e-45d4-86fe-1c2fb21d2090.png">
 
 Peaks 5:
+
 <img width="463" alt="image" src="https://user-images.githubusercontent.com/32418223/216429088-1624920b-92fc-434d-a859-b9b4b51f786f.png">
 
 
