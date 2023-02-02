@@ -1,4 +1,13 @@
-In this flight, we encountered super typhoon Hinnamnor. We did not encounter any cirrus.
+In this flight, we encountered super typhoon Hinnamnor. 
+
+
+To get a sense of where the plane was at each time and which water peaks that corresponds to, see the 2 below plots with the same color scale. 
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/32418223/216370475-4ddd533e-5441-4349-85b5-a24f2bf5f2bf.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/32418223/216377163-293041d8-7ece-4c0f-a028-5da6a991a767.png">
+
+
+We did not encounter any cirrus.
 Not as much of a depleted outlier as I had thought (however, check out F5...).
 There should be clouds from the WhatsApp messages, but CAPS has no cirrus data for this flight. I do see some bigger particles in peak 2.  However, the relative humidity doesn't seem compatible with cloud...
 
@@ -10,12 +19,6 @@ In peak 2 we do see the conditions closest to saturation during the flight, and 
 Pressure seen throughout the flight: 
 
 <img width="628" alt="image" src="https://user-images.githubusercontent.com/32418223/216368952-b636d79c-e308-4ca2-9545-7675e634af0c.png">
-
-To get a sense of where the plane was at each time and which water peaks that corresponds to, see the 2 below plots with the same color scale. 
-
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/32418223/216370475-4ddd533e-5441-4349-85b5-a24f2bf5f2bf.png">
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/32418223/216377163-293041d8-7ece-4c0f-a028-5da6a991a767.png">
-
 
 This is the trend for only peak 1 and 2:
 
