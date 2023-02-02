@@ -53,6 +53,9 @@ Tracer-tracer relation is not highly anamolous:
 For the whole flight: 
 
 <img width="750" alt="image" src="https://user-images.githubusercontent.com/32418223/216428255-3d1b467e-a574-49f6-8634-392b3aae6bd6.png">
+<img width="463" alt="image" src="https://user-images.githubusercontent.com/32418223/216429493-438f6684-5b55-48e5-bc83-e7d8fcbef1e4.png">
+
+For the zoom climb right before peak 1, we do not see the characteristic increase in O3. This zoom climb is slightly lower than the others, however.
 
 Peaks 1 and 2:
 
@@ -61,7 +64,7 @@ Peaks 1 and 2:
 Peaks 5:
 
 <img width="463" alt="image" src="https://user-images.githubusercontent.com/32418223/216429088-1624920b-92fc-434d-a859-b9b4b51f786f.png">
-
+Here we see a dip in CO AND O3 when we see a peak of water at ~27ppm and ~-500 DD, with the plane flying level. For the next smaller peak in water, still at the same altitude, we see decreasing O3 and no change in CO. 
 
 For descent: 
 
