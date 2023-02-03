@@ -61,9 +61,11 @@ Compare with the next double peak when we are out of the typhoon:
 Here you can also see pressure and potential temperature
 <img width="501" alt="image" src="https://user-images.githubusercontent.com/32418223/216500053-0cae9b97-344a-469f-8d99-e3f383c7e32d.png">
 
-In the turnaround region on the northeast track, we encounter a distinct airmass with showing a ~8K increase in PT and a spike in O3 and dip in CO, suggesting this airmass came from high up and sunk.
+In the turnaround region on the northeast track, we encounter a distinct airmass with showing a ~8K increase in PT and a spike in O3 and dip in CO, suggesting this airmass came from high up and sunk. Large decrease in RH. (tracks with being from higher region?)
 
 Although similar in water mixing ratio as the dips into the typhoon, this is much more depleted.
 Striking is the difference in tracer correlations between the fly-through of Hinnamnor and the air encountered immediately afterwards. At similar pressure, the fly-through of Hinn shows distinct increases in CO and O3 with increasing water. In the depleted double peak afterwards, the spikes in water correspond to dips in O3, and the first of the double peak shows an increase in CO, while the second peak shows no conclusive CO correlation (there is not any data).
 
 In the depleted region after the double peak, H2O and CO seem to track, but the correlation to O3 is inconclusive. This is a broad feature below 10ppm in water. Although this dive is similar to that seen in the previous dive, we see much lower water, and the CO feature is much broader, and the O3 background seems elevated compared to the rest of the flight. We see a dramatic decrease in RH here, as well. 
+
+* What do huge dips in RH signify?
