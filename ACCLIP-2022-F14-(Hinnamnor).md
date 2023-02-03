@@ -2,7 +2,7 @@ In this flight we encountered typhoon Hinnamnor. We are in the center of the sto
 
 <img width="351" alt="image" src="https://user-images.githubusercontent.com/32418223/216481892-f399244d-6c0e-4243-80c2-bd46b8b5f9eb.png">
 
-Here is the ROSCOE curtain plot from that day:
+I don't have any CAPS data. Here is the ROSCOE curtain plot from that day:
 
 <img width="928" alt="image" src="https://user-images.githubusercontent.com/32418223/216477629-6c806a33-8d84-4aeb-818e-a8ff3ddc3528.png">
 
@@ -20,7 +20,6 @@ Flight with tracers:
 Relative humidity: 
 
 <img width="496" alt="image" src="https://user-images.githubusercontent.com/32418223/216447772-ca198a23-9c5d-4ca0-9df9-f1aaab06fcd2.png">
-I don't have any CAPS data, but do have the following from ROSCOE:
 
 
 Sergey plot, whole flight:
