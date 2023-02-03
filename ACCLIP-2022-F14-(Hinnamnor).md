@@ -1,5 +1,7 @@
 In this flight we encountered typhoon Hinnamnor. We are in the center of the storm (but not flying over the eye) between 7-7:45 hrs. Here is a snapshot of Himawari data from 7:30 UTC:
 
+<img width="351" alt="image" src="https://user-images.githubusercontent.com/32418223/216664107-65ed7ed9-b7c2-4e32-b165-b7911fd72a20.png">
+
 <img width="351" alt="image" src="https://user-images.githubusercontent.com/32418223/216481892-f399244d-6c0e-4243-80c2-bd46b8b5f9eb.png">
 
 I don't have any CAPS data. Here is the ROSCOE curtain plot from that day:
