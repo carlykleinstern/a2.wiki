@@ -42,7 +42,7 @@ In the DD plot, amazing symmetry in the northeast out and back. However, there i
 
 without annotations: 
 
-<img width="505" alt="image" src="https://user-images.githubusercontent.com/32418223/216495431-d025a6c3-21ee-4b66-a133-eb5ed5fa8c48.png">
+<img width="505" alt="image" src="https://user-images.githubusercontent.com/32418223/216497719-e97422b3-e9e1-41a9-be77-29228d278681.png">
 
 with annotations: 
 
