@@ -6,6 +6,12 @@ Here is the ROSCOE curtain plot from that day:
 
 <img width="928" alt="image" src="https://user-images.githubusercontent.com/32418223/216477629-6c806a33-8d84-4aeb-818e-a8ff3ddc3528.png">
 
+Where the plane was as a function of time (black line is pot temp):
+
+<img width="462" alt="image" src="https://user-images.githubusercontent.com/32418223/216484099-ceea9df5-776c-4337-8486-91eb99eaf642.png">
+
+<img width="593" alt="image" src="https://user-images.githubusercontent.com/32418223/216484262-f1a9b975-9bf5-4c8e-801d-704d03913ddc.png">
+
 
 Flight with tracers:
 
@@ -15,7 +21,6 @@ Relative humidity:
 
 <img width="496" alt="image" src="https://user-images.githubusercontent.com/32418223/216447772-ca198a23-9c5d-4ca0-9df9-f1aaab06fcd2.png">
 I don't have any CAPS data, but do have the following from ROSCOE:
-
 
 
 Sergey plot, whole flight:
