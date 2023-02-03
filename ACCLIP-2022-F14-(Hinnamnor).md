@@ -21,7 +21,6 @@ Relative humidity:
 
 <img width="496" alt="image" src="https://user-images.githubusercontent.com/32418223/216447772-ca198a23-9c5d-4ca0-9df9-f1aaab06fcd2.png">
 
-
 Sergey plot, whole flight:
 
 <img width="495" alt="Screen Shot 2023-02-02 at 12 39 28 PM" src="https://user-images.githubusercontent.com/32418223/216454077-09fd8ca4-fdad-4cc6-a1cb-2f07513e2ade.png">
@@ -31,3 +30,20 @@ Flight 14:
 <img width="496" alt="image" src="https://user-images.githubusercontent.com/32418223/216454157-20aa763e-889f-4d8d-977e-a760e9c046a4.png">
 
 
+Focus on dips in and out of Hinnamnor:
+
+<img width="311" alt="image" src="https://user-images.githubusercontent.com/32418223/216493675-94bc8c42-cc38-4c71-ad05-9eed3906e48b.png">
+(colored by time)
+
+<img width="311" alt="image" src="https://user-images.githubusercontent.com/32418223/216493932-61c6b147-cb1b-447b-a301-b7e16c8bf8e9.png">
+(colored by DD).
+
+In the DD plot, amazing symmetry in the northeast out and back. However, there is asymmetry with the two legs overlapping, going out from Osan and then back. The return back to San is MUCH more depleted than the outbound leg. 
+
+without annotations: 
+
+<img width="505" alt="image" src="https://user-images.githubusercontent.com/32418223/216495431-d025a6c3-21ee-4b66-a133-eb5ed5fa8c48.png">
+
+with annotations: 
+
+<img width="505" alt="Screen Shot 2023-02-02 at 8 04 39 PM" src="https://user-images.githubusercontent.com/32418223/216495362-1403df76-f4f4-417b-bd7a-f811b4b5a339.png">
