@@ -53,3 +53,12 @@ without annotations:
 with annotations: 
 
 <img width="505" alt="Screen Shot 2023-02-02 at 8 04 39 PM" src="https://user-images.githubusercontent.com/32418223/216495362-1403df76-f4f4-417b-bd7a-f811b4b5a339.png">
+
+Compare with the next double peak when we are out of the typhoon: 
+
+<img width="501" alt="image" src="https://user-images.githubusercontent.com/32418223/216499190-401697b0-d3cc-4f2c-ab0a-f503402fbb66.png">
+
+Here you can also see pressure and potential temperature
+<img width="501" alt="image" src="https://user-images.githubusercontent.com/32418223/216500053-0cae9b97-344a-469f-8d99-e3f383c7e32d.png">
+
+Although similar in water mixing ratio as the dips into the typhoon, this is much more depleted.
