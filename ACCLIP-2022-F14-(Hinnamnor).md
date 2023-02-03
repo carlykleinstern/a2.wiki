@@ -69,3 +69,5 @@ Striking is the difference in tracer correlations between the fly-through of Hin
 In the depleted region after the double peak, H2O and CO seem to track, but the correlation to O3 is inconclusive. This is a broad feature below 10ppm in water. Although this dive is similar to that seen in the previous dive, we see much lower water, and the CO feature is much broader, and the O3 background seems elevated compared to the rest of the flight. We see a dramatic decrease in RH here, as well. 
 
 * What do huge dips in RH signify?
+
+For the remainder of the flight, we see another dive with yet new trends of water and depletion (more enriched than the previous two dives to ~140mb.
