@@ -17,6 +17,12 @@ Flight with tracers:
 
 <img width="463" alt="image" src="https://user-images.githubusercontent.com/32418223/216447294-5c547e1c-a6a8-4d22-8a78-803395c72992.png">
 
+
+We see a deviation from the main branch (we see this in F5 as well, but stronger and lower ozone here...):
+
+<img width="323" alt="image" src="https://user-images.githubusercontent.com/32418223/216498037-38554266-7aa2-4c82-9c94-faa71f1abebd.png">
+
+
 Relative humidity: 
 
 <img width="496" alt="image" src="https://user-images.githubusercontent.com/32418223/216447772-ca198a23-9c5d-4ca0-9df9-f1aaab06fcd2.png">
@@ -38,7 +44,7 @@ Focus on dips in and out of Hinnamnor:
 <img width="311" alt="image" src="https://user-images.githubusercontent.com/32418223/216493932-61c6b147-cb1b-447b-a301-b7e16c8bf8e9.png">
 (colored by DD).
 
-In the DD plot, amazing symmetry in the northeast out and back. However, there is asymmetry with the two legs overlapping, going out from Osan and then back. The return back to San is MUCH more depleted than the outbound leg. 
+In the DD plot, amazing symmetry in the northeast out and back (including in tracer space). However, there is asymmetry with the two legs overlapping, going out from Osan and then back. The return back to San is MUCH more depleted than the outbound leg. 
 
 without annotations: 
 
