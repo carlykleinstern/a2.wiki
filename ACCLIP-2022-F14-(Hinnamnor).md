@@ -1,4 +1,4 @@
-In this flight we encountered typhoon Hinnamnor. Here is a snapshot of Himawari data from 7:30 UTC:
+In this flight we encountered typhoon Hinnamnor. We are in the center of the storm (but not flying over the eye) between 7-7:45 hrs. Here is a snapshot of Himawari data from 7:30 UTC:
 
 <img width="461" alt="image" src="https://user-images.githubusercontent.com/32418223/216477439-082e2b36-e566-4944-a7cf-607301d39414.png">
 
