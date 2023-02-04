@@ -88,3 +88,11 @@ Now F5:
 <img width="559" alt="image" src="https://user-images.githubusercontent.com/32418223/216691818-7bf75dcc-8332-4840-8475-4bb919985dca.png">
 
 We only have CAPS data for F5. In F5, we see that these regions coincide with cirrus. The RHs are at or slightly below saturation. We see one, broad ozone decrease. With spikes of RH, we see some correlations and some anti-correlations with CO.
+
+This part of the flight looks particularly depleted:
+
+<img width="559" alt="image" src="https://user-images.githubusercontent.com/32418223/216734210-eafe7097-4d7f-48cc-b215-136d924d46e9.png">
+
+For the same region of the flight:
+
+<img width="559" alt="image" src="https://user-images.githubusercontent.com/32418223/216734643-5be17da8-6d9e-4b99-aa35-2737c4dd866f.png">
