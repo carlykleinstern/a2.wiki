@@ -104,3 +104,9 @@ For the same region of the flight:
 Tracer relations for all Korea flights:
 
 <img width="826" alt="image" src="https://user-images.githubusercontent.com/32418223/216735725-8be654ce-82ae-46c5-89ae-9212726068fa.png">
+
+Tracer relations for HOU22:
+
+<img width="448" alt="image" src="https://user-images.githubusercontent.com/32418223/216735879-b40442f3-c5c2-4b80-9035-c2c2eee3f2be.png">
+
+
