@@ -18,7 +18,7 @@ Flight with tracers:
 <img width="463" alt="image" src="https://user-images.githubusercontent.com/32418223/216447294-5c547e1c-a6a8-4d22-8a78-803395c72992.png">
 
 
-We see a deviation from the main branch (we see this in F5 as well, but stronger and lower ozone here...):
+We see a deviation from the main branch (we see this in F5 as well, but stronger and lower ozone here...see below):
 
 <img width="323" alt="image" src="https://user-images.githubusercontent.com/32418223/216498037-38554266-7aa2-4c82-9c94-faa71f1abebd.png">
 
@@ -71,3 +71,20 @@ In the depleted region after the double peak, H2O and CO seem to track, but the 
 * What do huge dips in RH signify?
 
 For the remainder of the flight, we see another dive with yet new trends of water and depletion (more enriched than the previous two dives to ~140mb.
+
+__________________________________________________________
+
+Comparison with F5:
+
+On the O3-CO plot, we see a highly depleted second branch to the regular trend, showing remarkably low O3. 
+First, F14 again:
+
+
+<img width="559" alt="image" src="https://user-images.githubusercontent.com/32418223/216691765-cd63f517-d2fc-4be5-87bc-2b406b53d160.png">
+
+
+Now F5: 
+
+<img width="559" alt="image" src="https://user-images.githubusercontent.com/32418223/216691818-7bf75dcc-8332-4840-8475-4bb919985dca.png">
+
+We only have CAPS data for F5. In F5, we see that these regions coincide with cirrus. The RHs are at or slightly below saturation. We see one, broad ozone decrease. With spikes of RH, we see some correlations and some anti-correlations with CO.
