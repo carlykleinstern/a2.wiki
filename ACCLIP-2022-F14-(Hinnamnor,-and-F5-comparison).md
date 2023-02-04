@@ -69,6 +69,8 @@ Striking is the difference in tracer correlations between the fly-through of Hin
 In the depleted region after the double peak, H2O and CO seem to track, but the correlation to O3 is inconclusive. This is a broad feature below 10ppm in water. Although this dive is similar to that seen in the previous dive, we see much lower water, and the CO feature is much broader, and the O3 background seems elevated compared to the rest of the flight. We see a dramatic decrease in RH here, as well. 
 
 * What do huge dips in RH signify?
+* Is brightness temperature a proxy for presence of clouds?
+* How to pick out continental convection?
 
 For the remainder of the flight, we see another dive with yet new trends of water and depletion (more enriched than the previous two dives to ~140mb.
 
@@ -96,3 +98,9 @@ This part of the flight looks particularly depleted:
 For the same region of the flight:
 
 <img width="559" alt="image" src="https://user-images.githubusercontent.com/32418223/216734643-5be17da8-6d9e-4b99-aa35-2737c4dd866f.png">
+
+---------------------------------------------
+
+Tracer relations for all Korea flights:
+
+<img width="826" alt="image" src="https://user-images.githubusercontent.com/32418223/216735725-8be654ce-82ae-46c5-89ae-9212726068fa.png">
