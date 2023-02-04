@@ -7,3 +7,8 @@ Here is our flight track superimposed over Himawari data, colored by the altitud
 Here is a time series of tracers and state variables: 
 ![image](https://user-images.githubusercontent.com/32418223/216778730-ec5bdedc-2d6a-4c8f-95c4-3e1b25b0576e.png)
 
+
+Here are profiles of tracers:
+
+![image](https://user-images.githubusercontent.com/32418223/216778886-b671f855-3c06-4680-bc62-c2bfdc88ebaf.png)
+
