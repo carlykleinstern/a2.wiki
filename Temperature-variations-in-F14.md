@@ -23,16 +23,4 @@
 
 ## Looking at ERA5 fields for different times, 70mb
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/fe42d687-95b2-4904-845f-908a08d58697)
-
-![image](https://github.com/carlykleinstern/a2/assets/32418223/d8f23045-5f2a-45ab-b21b-5317cdaf3cbd)
-
-![image](https://github.com/carlykleinstern/a2/assets/32418223/9083581f-ca2d-4372-9c51-0e7ddf226d89)
-
-![image](https://github.com/carlykleinstern/a2/assets/32418223/d3672ee9-0869-4582-b192-0b04b8314933)
-
-![image](https://github.com/carlykleinstern/a2/assets/32418223/4b492957-b1a1-4908-bb95-d0831cf86ab1)
-
-![image](https://github.com/carlykleinstern/a2/assets/32418223/9c457364-2383-46f8-9f1e-bcc811339fb9)
-
-![image](https://github.com/carlykleinstern/a2/assets/32418223/a89b5020-f889-4ece-a6ec-7fe2e1033c52)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/e68ed510-6e6d-47ca-9945-f175110801a5)
