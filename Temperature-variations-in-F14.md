@@ -6,6 +6,8 @@
 
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/badd7aac-e7f9-4184-9b00-d215da73df01)
 
+![image](https://github.com/carlykleinstern/a2/assets/32418223/d0e40d98-e136-45a9-9207-df34095d9878)
+
 
 ## Looking at ERA5 fields for different times, 100mb
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/1c82e922-3767-459a-bc33-40f67be1262a)
