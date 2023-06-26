@@ -25,3 +25,6 @@ We use focus on ERA5 data at 70 mb as it this is closest to the pressure at whic
 
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/bd80fcd5-38a3-46fb-84ea-27dbe6c4cf14)
 
+## Ozone
+![image](https://github.com/carlykleinstern/a2/assets/32418223/2f8f67c2-37ec-4311-92c0-b538bdd09fc0)
+
