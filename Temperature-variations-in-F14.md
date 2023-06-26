@@ -1,4 +1,5 @@
-
+## Summary
+Although we do see an oscillatory variation in temperature in ERA5 data, it is out of phase and not nearly as strong as the temperature variation seen in the aircraft data. 
 
 
 ## Time series of aircraft vs ERA5 temperatures 
