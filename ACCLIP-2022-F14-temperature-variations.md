@@ -29,3 +29,10 @@ We use focus on ERA5 data at 70 mb as it this is closest to the pressure at whic
 Unless my conversion from kg/kg to ppbv is wrong (28.9644 / 47.9982 * 1e9 * MMR), not only are O3 values from ERA5 much higher than from aircraft measurements, they also show the same periodic pattern as for ERA5 temperatures.
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/2f8f67c2-37ec-4311-92c0-b538bdd09fc0)
 
+I now show this same plot using ERA5 data from Sept 30 2022 (1 month after the typhoon sampling).
+
+## Temperature
+![image](https://github.com/carlykleinstern/a2/assets/32418223/59d3d761-d15a-4f3f-ac54-d9b1a668f4c4)
+
+## Ozone
+![image](https://github.com/carlykleinstern/a2/assets/32418223/bb4a5a66-efb3-47a6-89cc-df8f021977b0)
