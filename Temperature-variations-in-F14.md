@@ -12,7 +12,7 @@
 
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/c475adf5-e87c-4d38-a662-163426966aeb)
 
-## Maps colored by pressure and temperature
+## Maps colored by pressure and temperature (70mb)
 
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/fee45a57-4a06-40a2-8d15-54cf650d822c)
 
