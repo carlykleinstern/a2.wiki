@@ -36,3 +36,7 @@ I now show this same plot using ERA5 data from Sept 30 2022 (1 month after the t
 
 ## Ozone
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/bb4a5a66-efb3-47a6-89cc-df8f021977b0)
+
+The ozone and temperature variations are not as strong and periodic in ERA5 for 30 Sept as they are for 31 Aug. I know look at a couple of other typhoons and the temperature and O3 variations above them.
+
+
