@@ -1,6 +1,6 @@
 ## Summary
 Although we do see an oscillatory variation in temperature in ERA5 data, it is out of phase and not nearly as strong as the temperature variation seen in the aircraft data. When nearest to the typhoon (lowest latitudes) the extreme cold perturbation is not seen in ERA5.
-
+We use focus on ERA5 data at 70 mb as it this is closest to the pressure at which the aircraft measurements were taken near the typhoon.
 
 ## Time series of aircraft vs ERA5 temperatures 
 
