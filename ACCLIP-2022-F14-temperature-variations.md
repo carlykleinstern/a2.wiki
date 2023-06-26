@@ -27,7 +27,7 @@ We use focus on ERA5 data at 70 mb as it this is closest to the pressure at whic
 
 ## Ozone
 Unless my conversion from kg/kg to ppbv is wrong (28.9644 / 47.9982 * 1e9 * MMR), not only are O3 values from ERA5 much higher than from aircraft measurements, they also show the same periodic pattern as for ERA5 temperatures.
-![image](https://github.com/carlykleinstern/a2/assets/32418223/2f8f67c2-37ec-4311-92c0-b538bdd09fc0)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/102d39d0-0404-4615-8e5d-f64c1da2cfc0)
 
 I now show this same plot using ERA5 data from Sept 30 2022 (1 month after the typhoon sampling).
 
@@ -35,7 +35,7 @@ I now show this same plot using ERA5 data from Sept 30 2022 (1 month after the t
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/a6a280de-a215-44a8-bee6-c73aa9a289d5)
 
 ## Ozone
-![image](https://github.com/carlykleinstern/a2/assets/32418223/bb4a5a66-efb3-47a6-89cc-df8f021977b0)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/f5a7b279-6373-4cd6-8cd0-e36da98a8ab7)
 
 The ozone and temperature variations are not as strong and periodic in ERA5 for 30 Sept as they are for 31 Aug. I know look at a couple of other typhoons and the temperature and O3 variations above them.
 
