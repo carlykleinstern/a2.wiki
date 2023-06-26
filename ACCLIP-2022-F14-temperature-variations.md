@@ -26,5 +26,6 @@ We use focus on ERA5 data at 70 mb as it this is closest to the pressure at whic
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/bd80fcd5-38a3-46fb-84ea-27dbe6c4cf14)
 
 ## Ozone
+Unless my conversion from kg/kg to ppbv is wrong (28.9644 / 47.9982 * 1e9 * MMR), not only are O3 values from ERA5 much higher than from aircraft measurements, they also show the same out-of-phase periodic pattern.
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/2f8f67c2-37ec-4311-92c0-b538bdd09fc0)
 
