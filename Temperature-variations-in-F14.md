@@ -10,12 +10,11 @@
 
 ## Maps colored by pressure and temperature (70mb)
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/fee45a57-4a06-40a2-8d15-54cf650d822c)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/51d29e29-ee1a-4c9c-b262-4bba1b755273)
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/22bd0c66-598d-4693-b92e-5a80a0c89f5e)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/eb40ce7d-a1b5-427f-915a-1d4a3268819f)
 
-
-![image](https://github.com/carlykleinstern/a2/assets/32418223/1c6142f3-4cef-411b-a143-c3eb8c9dcfc7)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/2678ae5c-c7ba-4bcc-bb1d-bc8fd66f20a6)
 
 
 ## Looking at ERA5 fields for different times, 100mb
