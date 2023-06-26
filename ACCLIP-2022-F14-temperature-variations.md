@@ -32,7 +32,7 @@ Unless my conversion from kg/kg to ppbv is wrong (28.9644 / 47.9982 * 1e9 * MMR)
 I now show this same plot using ERA5 data from Sept 30 2022 (1 month after the typhoon sampling).
 
 ## Temperature
-![image](https://github.com/carlykleinstern/a2/assets/32418223/59d3d761-d15a-4f3f-ac54-d9b1a668f4c4)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/a6a280de-a215-44a8-bee6-c73aa9a289d5)
 
 ## Ozone
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/bb4a5a66-efb3-47a6-89cc-df8f021977b0)
