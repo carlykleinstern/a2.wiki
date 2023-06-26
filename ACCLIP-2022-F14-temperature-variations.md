@@ -5,6 +5,8 @@ We use focus on ERA5 data at 70 mb as it this is closest to the pressure at whic
 ## Time series of aircraft vs ERA5 temperatures 
 
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/c475adf5-e87c-4d38-a662-163426966aeb)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/8b64966f-a19e-4dd6-8f7e-b32145279bf7)
+
 
 <!--- ## Latitude plot ---> 
 <!--- ![image](https://github.com/carlykleinstern/a2/assets/32418223/d0e40d98-e136-45a9-9207-df34095d9878) --->
