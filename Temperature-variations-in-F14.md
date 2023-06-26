@@ -1,9 +1,12 @@
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/d0e40d98-e136-45a9-9207-df34095d9878)
+
 
 ## Time series of aircraft vs ERA5 temperatures 
 
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/c475adf5-e87c-4d38-a662-163426966aeb)
+
+## Latitude plot
+![image](https://github.com/carlykleinstern/a2/assets/32418223/d0e40d98-e136-45a9-9207-df34095d9878)
 
 ## Maps colored by pressure and temperature (70mb)
 
