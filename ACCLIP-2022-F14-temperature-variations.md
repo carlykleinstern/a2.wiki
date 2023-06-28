@@ -10,7 +10,10 @@ We use focus on ERA5 data at 70 mb as it this is closest to the pressure at whic
 ## Latitude
 Once again, ERA5 and aircraft are not well-aligned.
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/7186a41f-47e3-471e-a171-896c4283d045)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/6466b93a-6c10-4680-b1dc-df56fa3f5c80)
+
+Shift .5 degrees:
+![image](https://github.com/carlykleinstern/a2/assets/32418223/e0921d24-a949-4029-9acf-80d59892c3d8)
 
 
 <!--- ## Latitude plot ---> 
