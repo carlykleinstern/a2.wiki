@@ -12,8 +12,8 @@ Once again, ERA5 and aircraft are not well-aligned.
 
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/6466b93a-6c10-4680-b1dc-df56fa3f5c80)
 
-Shift .5 degrees:
-![image](https://github.com/carlykleinstern/a2/assets/32418223/e0921d24-a949-4029-9acf-80d59892c3d8)
+Shift -1 degrees:
+![image](https://github.com/carlykleinstern/a2/assets/32418223/a6bbd04e-4796-4260-88a6-c7fa35710e20)
 
 
 <!--- ## Latitude plot ---> 
