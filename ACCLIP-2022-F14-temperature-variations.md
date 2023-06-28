@@ -7,6 +7,11 @@ We use focus on ERA5 data at 70 mb as it this is closest to the pressure at whic
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/c475adf5-e87c-4d38-a662-163426966aeb)
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/8b64966f-a19e-4dd6-8f7e-b32145279bf7)
 
+## Latitude
+Once again, ERA5 and aircraft are not well-aligned.
+
+![image](https://github.com/carlykleinstern/a2/assets/32418223/7186a41f-47e3-471e-a171-896c4283d045)
+
 
 <!--- ## Latitude plot ---> 
 <!--- ![image](https://github.com/carlykleinstern/a2/assets/32418223/d0e40d98-e136-45a9-9207-df34095d9878) --->
