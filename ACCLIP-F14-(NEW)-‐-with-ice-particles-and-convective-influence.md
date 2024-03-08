@@ -1,0 +1,12 @@
+D1
+![image](https://github.com/carlykleinstern/a2/assets/32418223/f91fabb4-01fb-4852-b1d2-8e9bb117c840)
+D2
+![image](https://github.com/carlykleinstern/a2/assets/32418223/a91e1e3e-4961-4e51-9563-a203f8936fe9)
+D3
+![image](https://github.com/carlykleinstern/a2/assets/32418223/ac2650d7-ec29-4194-86a8-38aec00025fd)
+D4
+![image](https://github.com/carlykleinstern/a2/assets/32418223/faba19a1-83ef-43db-a3ed-5468e8c2f311)
+D5
+![image](https://github.com/carlykleinstern/a2/assets/32418223/c87fe19e-444f-48eb-93d9-5401c8afcd86)
+D6
+![image](https://github.com/carlykleinstern/a2/assets/32418223/e418e154-a107-4dbb-abb0-e892822f6458)
