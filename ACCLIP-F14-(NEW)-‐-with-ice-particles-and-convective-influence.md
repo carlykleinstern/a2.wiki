@@ -1,18 +1,19 @@
 D1
-![image](https://github.com/carlykleinstern/a2/assets/32418223/4d1209e1-b2cb-4168-8dcc-3942966efb52)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/2152b849-6188-47a2-9fc0-00423050d3e4)
 
 D2
-![image](https://github.com/carlykleinstern/a2/assets/32418223/4c0dec9f-9e9f-4121-8cbe-33edae3a81f3)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/54db5c8f-4a6d-46b3-820d-6d64738a0f71)
 
 D3
-![image](https://github.com/carlykleinstern/a2/assets/32418223/59c75f3e-30dc-46ac-8353-36fbeec9b9d9)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/4ccede14-5e9a-4cdb-9ef4-a5b8685dd583)
 
 D4
-![image](https://github.com/carlykleinstern/a2/assets/32418223/04f28f4f-b2e8-4683-92ce-5e22e3d40acc)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/e46ad49a-94a0-4ca2-ac13-62ca9dbbddc5)
 
 D5
-![image](https://github.com/carlykleinstern/a2/assets/32418223/3d83c2a7-8a12-48bc-95b7-8a846646c1bc)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/ab3b44e6-e681-4689-b345-2ce540d22dd8)
 
 D6
-![image](https://github.com/carlykleinstern/a2/assets/32418223/630b59e6-ca16-444e-bba2-baff3530e6bb)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/42d7ec46-8076-4ba9-a2d2-516e92ee5bc4)
+
 
