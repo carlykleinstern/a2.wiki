@@ -1,3 +1,5 @@
+Black is descent, purple is level/ bottom of dive, red is ascent
+
 D1
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/2152b849-6188-47a2-9fc0-00423050d3e4)
 
