@@ -1,21 +1,27 @@
 Black is descent, purple is level/ bottom of dive, red is ascent
 
 D1
-![image](https://github.com/carlykleinstern/a2/assets/32418223/2152b849-6188-47a2-9fc0-00423050d3e4)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/09882e73-5a6c-42b4-9429-5c810069a2f1)
+
 
 D2
-![image](https://github.com/carlykleinstern/a2/assets/32418223/54db5c8f-4a6d-46b3-820d-6d64738a0f71)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/73bd6a23-4356-4a69-99a0-21a5dfaa1396)
+
 
 D3
-![image](https://github.com/carlykleinstern/a2/assets/32418223/4ccede14-5e9a-4cdb-9ef4-a5b8685dd583)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/7f7deef5-0ded-4ee5-b05d-457661c822e1)
+
 
 D4
-![image](https://github.com/carlykleinstern/a2/assets/32418223/e46ad49a-94a0-4ca2-ac13-62ca9dbbddc5)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/8c6c9a9a-3f97-4e8c-ad70-872e1b70f54a)
+
 
 D5
-![image](https://github.com/carlykleinstern/a2/assets/32418223/ab3b44e6-e681-4689-b345-2ce540d22dd8)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/164cd6d7-aeec-4fc4-be53-1fd8e106f114)
+
 
 D6
-![image](https://github.com/carlykleinstern/a2/assets/32418223/42d7ec46-8076-4ba9-a2d2-516e92ee5bc4)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/303c2baf-d335-4f6b-a1ae-d1a5e20e8483)
+
 
 
