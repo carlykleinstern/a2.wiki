@@ -1,5 +1,7 @@
 Black is descent, purple is level/ bottom of dive, red is ascent
 
+Dark blue points are regions of cirrus.
+
 D1
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/09882e73-5a6c-42b4-9429-5c810069a2f1)
 
