@@ -28,5 +28,4 @@ D6
 
 Using MODIS Cloud Top Height data:
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/5157407e-81f3-4568-8859-71b35e76e05d)
-
+![image](https://github.com/carlykleinstern/a2/assets/32418223/b3798ab5-464f-4809-a763-de3135771767)
