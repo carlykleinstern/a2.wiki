@@ -36,5 +36,5 @@ Let's look at some maps, separating the outbound (from Osan) vs inbound leg so t
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/1fc29e45-2abe-40a0-9784-d5023f773270)
 
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/8173dc5f-1160-4c7c-b852-f69e62f1d9b6)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/35621dbe-086f-42af-ade1-d4b00a5e4090)
 
