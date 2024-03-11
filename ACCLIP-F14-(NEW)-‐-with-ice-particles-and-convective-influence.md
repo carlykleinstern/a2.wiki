@@ -38,3 +38,4 @@ Let's look at some maps, separating the outbound (from Osan) vs inbound leg so t
 
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/a480c326-3ef3-49ee-bd93-13d83ae0f09c)
 
+These images are pretty useless though - because we have MODIS and ERA5 not at the exact time that we sampled the TC. Instead, we would need to use Himawari data, which we have much higher temporal resolution. 
