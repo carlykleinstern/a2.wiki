@@ -33,8 +33,8 @@ Using MODIS Cloud Top Height data:
 Now we see that the plane actually sampled air to the left of the TC eye.
 Let's look at some maps, separating the outbound (from Osan) vs inbound leg so the flight paths do not overlap:
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/1fc29e45-2abe-40a0-9784-d5023f773270)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/ae0f5fcc-f763-4663-bf9d-a19e2625e718)
 
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/35621dbe-086f-42af-ade1-d4b00a5e4090)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/a480c326-3ef3-49ee-bd93-13d83ae0f09c)
 
