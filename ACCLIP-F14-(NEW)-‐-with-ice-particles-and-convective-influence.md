@@ -43,4 +43,5 @@ Cloud top pressure (mbar) colorbar: purple is lowest pressure (highest altitude)
 
 Now let's look at time series:
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/7578e765-810f-41fa-8bab-8c85c8844eee)
+
+![image](https://github.com/carlykleinstern/a2/assets/32418223/a777b0ca-f03e-4e98-8806-a717d2f7cb38)
