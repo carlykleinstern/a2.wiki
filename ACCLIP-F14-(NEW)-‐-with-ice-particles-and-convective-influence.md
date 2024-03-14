@@ -31,11 +31,9 @@ Using MODIS Cloud Top Height data:
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/b3798ab5-464f-4809-a763-de3135771767)
 
 Now we see that the plane actually sampled air to the left of the TC eye.
-Let's look at some maps, separating the outbound (from Osan) vs inbound leg so the flight paths do not overlap:
+Let's look at some maps, separating the outbound (from Osan) vs inbound leg so the flight paths do not overlap (using Himawari data):
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/ae0f5fcc-f763-4663-bf9d-a19e2625e718)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/f1cf31c4-e028-426c-a045-bc32ff5f9db9)
 
+![image](https://github.com/carlykleinstern/a2/assets/32418223/9092c16c-c20a-4092-b512-d89646256cdd)
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/a480c326-3ef3-49ee-bd93-13d83ae0f09c)
-
-These images are pretty useless though - because we have MODIS and ERA5 not at the exact time that we sampled the TC. Instead, we would need to use Himawari data, which we have much higher temporal resolution. 
