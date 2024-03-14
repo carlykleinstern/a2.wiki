@@ -25,12 +25,6 @@ D5
 D6
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/255fcd17-a4e6-4b30-a8e7-331d02baab3a)
 
-
-
-Using MODIS Cloud Top Height data:
-
-![image](https://github.com/carlykleinstern/a2/assets/32418223/b3798ab5-464f-4809-a763-de3135771767)
-
 Now we see that the plane actually sampled air to the left of the TC eye.
 Let's look at some maps, separating the outbound (from Osan) vs inbound leg so the flight paths do not overlap (using Himawari data):
 
