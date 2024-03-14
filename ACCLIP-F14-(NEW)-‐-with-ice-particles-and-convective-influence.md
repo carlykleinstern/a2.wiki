@@ -3,27 +3,28 @@ Black is descent, purple is level/ bottom of dive, red is ascent
 Dark blue points are regions of cirrus.
 
 D1
-![image](https://github.com/carlykleinstern/a2/assets/32418223/09882e73-5a6c-42b4-9429-5c810069a2f1)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/6f737b19-9f60-4eb1-9656-942efef8b6b1)
 
 
 D2
-![image](https://github.com/carlykleinstern/a2/assets/32418223/73bd6a23-4356-4a69-99a0-21a5dfaa1396)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/5fa5d769-b9fc-4e15-9881-45d4c5d0d0ed)
 
 
 D3
-![image](https://github.com/carlykleinstern/a2/assets/32418223/7f7deef5-0ded-4ee5-b05d-457661c822e1)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/801cb69e-ac92-4278-ada8-d7333b32f318)
 
 
 D4
-![image](https://github.com/carlykleinstern/a2/assets/32418223/8c6c9a9a-3f97-4e8c-ad70-872e1b70f54a)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/53ba30e3-7884-41f9-be82-bbb1ce2e660a)
 
 
 D5
-![image](https://github.com/carlykleinstern/a2/assets/32418223/164cd6d7-aeec-4fc4-be53-1fd8e106f114)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/f73afe86-cfc9-452b-8fd9-e08abc3b584e)
 
 
 D6
-![image](https://github.com/carlykleinstern/a2/assets/32418223/303c2baf-d335-4f6b-a1ae-d1a5e20e8483)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/255fcd17-a4e6-4b30-a8e7-331d02baab3a)
+
 
 
 Using MODIS Cloud Top Height data:
@@ -33,9 +34,9 @@ Using MODIS Cloud Top Height data:
 Now we see that the plane actually sampled air to the left of the TC eye.
 Let's look at some maps, separating the outbound (from Osan) vs inbound leg so the flight paths do not overlap (using Himawari data):
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/f1cf31c4-e028-426c-a045-bc32ff5f9db9)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/5d00bb15-28a0-4de7-9a06-d4b0fd10c4f9)
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/9092c16c-c20a-4092-b512-d89646256cdd)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/09463232-262b-4bc3-82d4-8fc8d2f91315)
 
 Dark red is cirrus in the far right plots! 
 Cloud top pressure (mbar) colorbar: purple is lowest pressure (highest altitude)
