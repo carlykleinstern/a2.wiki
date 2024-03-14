@@ -36,6 +36,7 @@ Dark red is cirrus in the far right plots!
 Cloud top pressure (mbar) colorbar: purple is lowest pressure (highest altitude)
 
 Now let's look at time series (yellowgreen points denote cirrus!!):
+Black is descent, red is ascent.
 
+![image](https://github.com/carlykleinstern/a2/assets/32418223/b7b4a874-6ea5-46b2-9626-463958da4a21)
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/6e29e8e9-0be0-4bd4-86fc-cb046902c876)
