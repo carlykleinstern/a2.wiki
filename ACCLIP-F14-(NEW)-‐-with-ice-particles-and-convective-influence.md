@@ -35,7 +35,7 @@ Let's look at some maps, separating the outbound (from Osan) vs inbound leg so t
 Dark red is cirrus in the far right plots! 
 Cloud top pressure (mbar) colorbar: purple is lowest pressure (highest altitude)
 
-Now let's look at time series:
+Now let's look at time series (yellowgreen points denote cirrus!!):
 
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/2ee24aeb-e9d1-4528-92f9-cacc050ada36)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/6e29e8e9-0be0-4bd4-86fc-cb046902c876)
