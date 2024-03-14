@@ -37,4 +37,5 @@ Let's look at some maps, separating the outbound (from Osan) vs inbound leg so t
 
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/9092c16c-c20a-4092-b512-d89646256cdd)
 
-Dark red is cirrus in the far right plots!
+Dark red is cirrus in the far right plots! 
+Cloud top pressure (mbar) colorbar: purple is lowest pressure (highest altitude)
