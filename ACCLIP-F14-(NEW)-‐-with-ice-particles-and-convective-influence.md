@@ -34,9 +34,9 @@ Using MODIS Cloud Top Height data:
 Now we see that the plane actually sampled air to the left of the TC eye.
 Let's look at some maps, separating the outbound (from Osan) vs inbound leg so the flight paths do not overlap (using Himawari data):
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/5d00bb15-28a0-4de7-9a06-d4b0fd10c4f9)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/efc78d38-c940-4971-8dba-87c7ee550dec)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/eac5f0c5-1f91-44ad-aea6-f0284938dff0)
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/09463232-262b-4bc3-82d4-8fc8d2f91315)
 
 Dark red is cirrus in the far right plots! 
 Cloud top pressure (mbar) colorbar: purple is lowest pressure (highest altitude)
