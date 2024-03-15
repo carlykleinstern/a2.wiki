@@ -26,6 +26,13 @@ D6
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/255fcd17-a4e6-4b30-a8e7-331d02baab3a)
 
 Now we see that the plane actually sampled air to the left of the TC eye.
+Here are where the dives occured, overlaid on Himawari data:
+
+![image](https://github.com/carlykleinstern/a2/assets/32418223/5f402c51-2404-4eef-85c5-0d98031e0240)
+
+![image](https://github.com/carlykleinstern/a2/assets/32418223/5ce0c679-296d-4ff8-8839-c8402b9b1c47)
+
+
 Let's look at some maps, separating the outbound (from Osan) vs inbound leg so the flight paths do not overlap (using Himawari data):
 
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/efc78d38-c940-4971-8dba-87c7ee550dec)
@@ -38,5 +45,5 @@ Cloud top pressure (mbar) colorbar: purple is lowest pressure (highest altitude)
 Now let's look at time series (yellowgreen points denote cirrus!!):
 Black is descent, red is ascent.
 
-![image](https://github.com/carlykleinstern/a2/assets/32418223/b7b4a874-6ea5-46b2-9626-463958da4a21)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/6a0487ee-63c6-4fe8-a05f-0566fe8fa2b0)
 
