@@ -48,3 +48,6 @@ Black is descent, red is ascent.
 
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/6a0487ee-63c6-4fe8-a05f-0566fe8fa2b0)
 
+D1 ZOOOOM in:
+
+![image](https://github.com/carlykleinstern/a2/assets/32418223/cc96a8df-9c19-4050-b7bd-40680b45e537)
