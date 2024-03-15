@@ -36,7 +36,8 @@ Here are where the dives occured, overlaid on Himawari data:
 Let's look at some maps, separating the outbound (from Osan) vs inbound leg so the flight paths do not overlap (using Himawari data):
 
 ![image](https://github.com/carlykleinstern/a2/assets/32418223/efc78d38-c940-4971-8dba-87c7ee550dec)
-![image](https://github.com/carlykleinstern/a2/assets/32418223/eac5f0c5-1f91-44ad-aea6-f0284938dff0)
+![image](https://github.com/carlykleinstern/a2/assets/32418223/97faf71b-8819-408c-b3b6-47d672a2705a)
+
 
 
 Dark red is cirrus in the far right plots! 
